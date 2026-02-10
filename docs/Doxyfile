@@ -119,7 +119,7 @@ INPUT += $(PROJECT_PATH)/components/battery_service/monitors/include/voltage_mon
 INPUT += $(PROJECT_PATH)/components/ota_service/include/ota_service.h
 INPUT += $(PROJECT_PATH)/components/ota_service/include/esp_fs_ota.h
 INPUT += $(PROJECT_PATH)/components/ota_service/include/ota_proc_default.h
-## Dispatcher framwork
+## Dispatcher framework
 INPUT += $(PROJECT_PATH)/components/esp_dispatcher/include/periph_service.h
 INPUT += $(PROJECT_PATH)/components/esp_dispatcher/include/audio_service.h
 ## Cloud Services
